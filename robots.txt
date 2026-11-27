@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jiah558.github.io/jiahao/

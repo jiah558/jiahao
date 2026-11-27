@@ -1,0 +1,17 @@
+{
+  "name": "刘嘉豪 · Liu Jiahao",
+  "short_name": "刘嘉豪",
+  "description": "刘嘉豪的求职主页 · 运营 / 客户 / 业务支持",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3efe9",
+  "theme_color": "#f3efe9",
+  "icons": [
+    {"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
