@@ -1,4 +1,4 @@
-const VERSION = 'jiahao-v2';
+const VERSION = 'jiahao-v3-icons';
 const SHELL = [
   './',
   'index.html',
@@ -14,6 +14,8 @@ const SHELL = [
   'assets/icons/apple-touch-icon.png',
   'assets/icons/favicon-32.png',
   'assets/icons/favicon-48.png',
+  'assets/icons/favicon.svg',
+  'assets/icons/favicon.ico',
   'assets/projects/invest.jpg',
   'assets/projects/kitchen.jpg',
   'assets/projects/tyb.jpg',
