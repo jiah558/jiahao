@@ -170,12 +170,15 @@ section.block + section.block{border-top:1px solid var(--line);margin-top:12px}
 .campus .meta{color:var(--muted);font-size:12.5px;margin-bottom:6px}
 
 /* internship */
-.job-title{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline;margin-bottom:8px}
+.job + .job{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.job-title{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline;margin-bottom:4px}
 .job-title .t{font-weight:700;font-size:15.5px}
 .job-title .r{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.job-loc{color:var(--muted);font-size:13px;margin-bottom:8px}
 ul.bullets{padding-left:1.15em}
 ul.bullets li{margin:0 0 7px;font-size:14.5px;line-height:1.65}
 ul.bullets li::marker{color:var(--sage)}
+ul.bullets li:last-child{margin-bottom:0}
 
 /* projects */
 .projects{display:flex;flex-direction:column;gap:14px}

@@ -1,4 +1,4 @@
-const VERSION = 'jiahao-v1';
+const VERSION = 'jiahao-v2';
 const SHELL = [
   './',
   'index.html',
